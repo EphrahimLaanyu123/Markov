@@ -1,0 +1,117 @@
+/* Retro Terminal Theme */
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #0d0d0d; /* dark terminal background */
+    color: #3374ff; /* classic green terminal text */
+    overflow-x: hidden;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #3374ff;
+    box-shadow: 0 0 20px #3374ff;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.2em;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 5px #3374ff;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.controls input,
+.controls select,
+.controls button {
+    font-family: 'Courier New', monospace;
+    font-size: 1em;
+    background-color: black;
+    color: #3374ff;
+    border: 1px solid #3374ff;
+    padding: 8px 12px;
+    transition: all 0.2s;
+}
+
+.controls input:focus,
+.controls select:focus,
+.controls button:focus {
+    outline: none;
+    box-shadow: 0 0 10px #3374ff;
+}
+
+.controls button {
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background-color: #3374ff;
+    color: black;
+    font-weight: bold;
+}
+
+#signalBox {
+    border: 1px solid #3374ff;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: inset 0 0 10px #3374ff;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#signalBox h2 {
+    margin: 0 0 10px 0;
+    text-shadow: 0 0 5px #3374ff;
+}
+
+#signalText {
+    font-size: 1.2em;
+    word-break: break-word;
+}
+
+.chart-container {
+    border: 1px solid #3374ff;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 0 15px #3374ff;
+}
+
+canvas {
+    background-color: black;
+    border: 1px solid #3374ff;
+}
+
+/* Optional blinking cursor effect for retro feel */
+#signalText::after {
+    content: '|';
+    animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* Add grid-like lines on chart container for old-school vibes */
+.chart-container::before {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to right, #3374ff 1px, transparent 1px),
+                      linear-gradient(to bottom, #3374ff 1px, transparent 1px);
+    background-size: 20px 20px;
+    pointer-events: none;
+    opacity: 0.1;
+}

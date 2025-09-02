@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Trade Signals</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>WELCOME MASTER EPHRAHIM</h1>
+
+    <div class="controls">
+      <input type="text" id="ticker" placeholder="Enter ticker (e.g., GOOGL)" value="GOOGL">
+      <select id="interval">
+        <option value="1h">1 Hour</option>
+        <option value="15m">15 Minutes</option>
+        <option value="1d">1 Day</option>
+      </select>
+      <button id="getSignal">Get Signal</button>
+    </div>
+
+    <div id="signalBox">
+      <h2>Signal Info</h2>
+      <p id="signalText">Press "Get Signal" to fetch the latest trade signal.</p>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="priceChart"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
